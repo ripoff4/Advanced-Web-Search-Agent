@@ -1,0 +1,6 @@
+langgraph
+langchain
+langchain-openai
+openai
+crawl4ai
+sentence-transformers
